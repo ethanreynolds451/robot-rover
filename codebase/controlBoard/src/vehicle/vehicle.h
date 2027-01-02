@@ -273,7 +273,7 @@ class Vehicle {
     
         void update_outputs(){
             fan_pwm.set(data.input.get_f_speed());
-            brake_relay.set(!data.input.get_brake());
+            brake_relay.set(!data.input.get_brake());               // Brake relay is inverted! NC = Brake On
             reverse_1_relay.set(data.input.get_reverse());
             reverse_2_relay.set(data.input.get_reverse());
             s_reverse_1_relay.set(data.input.get_s_reverse());
